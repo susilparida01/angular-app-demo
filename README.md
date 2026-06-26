@@ -25,6 +25,12 @@ an appointment booking system:
 - Keep the code simple enough for a new Angular developer to understand and
   extend.
 
+## Screeen Shots
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
 ## Objectives
 
 - Use Angular standalone components instead of NgModules.
